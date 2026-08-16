@@ -1,0 +1,3 @@
+import type { Metadata } from "next"; import { headers } from "next/headers"; import "./globals.css";
+export async function generateMetadata():Promise<Metadata>{const h=await headers();const host=h.get("host")||"localhost:3000";const proto=h.get("x-forwarded-proto")||"http";const image=`${proto}://${host}/og.png`;const title="Древние чары — AncientEnchantments";const description="Энциклопедия древних чар, редкой добычи и ритуального алтаря Minecraft-сервера.";return{title,description,openGraph:{title,description,images:[image]},twitter:{card:"summary_large_image",title,description,images:[image]}}}
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="ru"><body>{children}</body></html>}
