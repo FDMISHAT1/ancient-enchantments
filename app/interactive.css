@@ -1,0 +1,34 @@
+.finder {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 50px;
+  padding: 38px;
+  border: 1px solid #365746;
+  background: linear-gradient(135deg, #102219, #09110d);
+  box-shadow: 10px 10px #050907;
+}
+.finder small { font: 9px var(--mono); color: var(--mint); letter-spacing: .16em; }
+.finder h2 { margin: 9px 0 22px; font-size: 31px; letter-spacing: -.035em; }
+.finder input {
+  width: 100%;
+  padding: 15px 17px;
+  border: 1px solid var(--line);
+  outline: 0;
+  background: #07100d;
+  color: var(--ink);
+  font: 13px var(--mono);
+}
+.finder input:focus { border-color: var(--mint); box-shadow: 0 0 0 3px #71f0ac16; }
+.finder-results { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.finder-results a { position: relative; padding: 15px 38px 15px 16px; border: 1px solid var(--line); background: #0b1712; }
+.finder-results a:hover { border-color: var(--mint); background: #10261b; }
+.finder-results b,.finder-results span { display: block; }
+.finder-results b { font-size: 13px; }
+.finder-results span { margin-top: 4px; color: var(--muted); font-size: 10px; }
+.finder-results i { position: absolute; right: 15px; top: 22px; color: var(--mint); font-style: normal; }
+.finder-results p { color: var(--muted); }
+.faq details[open] { border-color: var(--mint); }
+.faq details[open] summary { color: var(--mint); }
+.faq summary::marker { color: var(--mint); }
+@media(max-width:900px){.finder{grid-template-columns:1fr}.finder-results{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.finder{padding:24px;gap:25px}.finder-results{grid-template-columns:1fr}}
